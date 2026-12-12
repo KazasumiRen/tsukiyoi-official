@@ -25,4 +25,59 @@
 <section id="news"><h2>お知らせ</h2><p><time>2026年12月12日</time>　ノベルゲーム版公開</p><a href="https://kazasumiren.github.io/tsukiyo-monogatari/">ノベルゲーム版へ</a></section>
 <section id="related"><h2>関連作品</h2><h3>本日も、これといって。</h3><p>― 雨宮由佳という人 ―</p><p>月宵界とは少し離れた場所で、今日も変わらぬ日常を過ごす一人の会社員。<br>そんな雨宮さんの、何気ない日々を描いた短編作品です。</p><p class="muted">公開予定：2027年1月7日以降</p></section>
 <section id="credits"><h2>著者・制作室</h2><p>風澄 蓮（Kazasumi Ren）<br>月宵界物語制作室</p><a href="https://kakuyomu.jp/users/KazasumiRen">カクヨム</a><p><a href="https://x.com/Tsukuyoikai" target="_blank" rel="noopener noreferrer">月宵界物語公式 X</a></p></section>
-<section id="rights"><h2>二次創作ガイドライン</h2><div class="rights-body"><p>『月宵界物語』では、非営利目的の二次創作を歓迎しています。</p><h3>1．許可されていること</h3><ul><li>イラスト・小説・動画などの二次創作</li><li>手描き・デジタル・AIによる創作</li><li>公式イラストを使用した加工・AI生成</li></ul><h3>2．守っていただきたいこと</h3><ul><li>公式イラストを使用した場合は、コピーライトを明記してください。</li><li>AIを使用した場合は、その旨を明記してください。</li><li>第三者の権利および使用するAIサービスの利用規約を遵守してください。</li></ul><h3>3．禁止事項</h3><ul><li>公式素材の無加工での転載・再配布</li><li>公式作品と誤認させる行為</li><li>事前許可のない営利目的での利用</li></ul><h3>4．コピーライト表記</h3><p><span id="rights-copy">© 風澄 蓮／月宵界物語制作室</span> <button type="button" id="rights-copy-button">コピー</button></p><p>『月宵界物語』の世界を、皆さまそれぞれの創作で楽しんでいただければ幸いです。</p><p class="muted">制作の一部に生成AIを使用しています。</p></div></section></main><footer><a href="#top">月宵界への入口</a><a href="#rights">利用方針</a><p class="muted">© 風澄 蓮／月宵界物語制作室</p></footer><script>const bgm=document.getElementById('bgm'),sound=document.getElementById('sound'),volume=document.getElementById('volume'),menu=document.getElementById('menu'),toggle=document.getElementById('toggle');bgm.volume=.35;sound.onclick=async()=>{if(bgm.paused){try{await bgm.play();sound.textContent='♪ ON'}catch(e){sound.textContent='再生できません'}}else{bgm.pause();sound.textContent='♪ OFF'}};volume.oninput=()=>bgm.volume=Number(volume.value);toggle.onclick=()=>{menu.hidden=!menu.hidden;toggle.setAttribute('aria-expanded',String(!menu.hidden))};menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false')});document.querySelectorAll(".gallery-art").forEach(b=>b.onclick=()=>{const d=document.getElementById("artdialog"),i=b.querySelector("img"),j=d.querySelector("img");j.src=i.src;j.alt=i.alt;d.showModal()});</script><script>document.getElementById('rights-copy-button').addEventListener('click',async function(){const t=document.getElementById('rights-copy');try{await navigator.clipboard.writeText(t.textContent);this.textContent='コピー済み'}catch(e){const r=document.createRange();r.selectNodeContents(t);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);this.textContent='選択済み（Ctrl+C）'}});</script></body></html>
+<section id="rights"><h2>二次創作ガイドライン</h2><div class="rights-body"><p>『月宵界物語』では、非営利目的の二次創作を歓迎しています。</p><h3>1．許可されていること</h3><ul><li>イラスト・小説・動画などの二次創作</li><li>手描き・デジタル・AIによる創作</li><li>公式イラストを使用した加工・AI生成</li></ul><h3>2．守っていただきたいこと</h3><ul><li>公式イラストを使用した場合は、コピーライトを明記してください。</li><li>AIを使用した場合は、その旨を明記してください。</li><li>第三者の権利および使用するAIサービスの利用規約を遵守してください。</li></ul><h3>3．禁止事項</h3><ul><li>公式素材の無加工での転載・再配布</li><li>公式作品と誤認させる行為</li><li>事前許可のない営利目的での利用</li></ul><h3>4．コピーライト表記</h3><p><span id="rights-copy">© 風澄 蓮／月宵界物語制作室</span> <button type="button" id="rights-copy-button">コピー</button></p><p>『月宵界物語』の世界を、皆さまそれぞれの創作で楽しんでいただければ幸いです。</p><p class="muted">制作の一部に生成AIを使用しています。</p></div></section></main><footer><a href="#top">月宵界への入口</a><a href="#rights">利用方針</a><p class="muted">© 風澄 蓮／月宵界物語制作室</p></footer><script>const bgm=document.getElementById('bgm'),sound=document.getElementById('sound'),volume=document.getElementById('volume'),menu=document.getElementById('menu'),toggle=document.getElementById('toggle');bgm.volume=.35;sound.onclick=async()=>{if(bgm.paused){try{await bgm.play();sound.textContent='♪ ON'}catch(e){sound.textContent='再生できません'}}else{bgm.pause();sound.textContent='♪ OFF'}};volume.oninput=()=>bgm.volume=Number(volume.value);toggle.onclick=()=>{menu.hidden=!menu.hidden;toggle.setAttribute('aria-expanded',String(!menu.hidden))};menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false')});document.querySelectorAll(".gallery-art").forEach(b=>b.onclick=()=>{const d=document.getElementById("artdialog"),i=b.querySelector("img"),j=d.querySelector("img");j.src=i.src;j.alt=i.alt;d.showModal()});</script><script>document.getElementById('rights-copy-button').addEventListener('click',async function(){const t=document.getElementById('rights-copy');try{await navigator.clipboard.writeText(t.textContent);this.textContent='コピー済み'}catch(e){const r=document.createRange();r.selectNodeContents(t);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);this.textContent='選択済み（Ctrl+C）'}});</script><script>
+(() => {
+  const stage = document.querySelector('#top');
+  const petals = [...stage.querySelectorAll(':scope > .petal')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!petals.length || !Element.prototype.animate || !CSS.supports('translate','1px')) return;
+  const random = (a,b) => a + (b-a)*Math.random();
+  let firstVisit = true, timer, extra, active = [];
+  function clear() {
+    clearTimeout(timer);
+    active.forEach(animation => animation.cancel());
+    active = [];
+    extra?.remove();
+    extra = null;
+  }
+  function schedule(first) {
+    if (!reduced.matches && !document.hidden)
+      timer = setTimeout(breeze, first ? random(30000,60000) : random(90000,180000));
+  }
+  function breeze() {
+    firstVisit = false;
+    const roll = Math.random();
+    const type = roll < .6 ? 0 : roll < .9 ? 1 : 2;
+    const count = Math.round(petals.length * [.2,.3,.5][type]);
+    const duration = random(10000,15000);
+    const distance = Math.min(innerWidth*.115,155)*[.52,.75,1][type]*random(.83,1.1);
+    const lift = random(.09,.25);
+    extra = document.createElement('div');
+    extra.setAttribute('aria-hidden','true');
+    extra.style.cssText = 'position:absolute;inset:0;pointer-events:none;z-index:2;opacity:0';
+    for(let n=0; n<count; n++) {
+      const p = petals[n].cloneNode(false);
+      p.style.left = (100*(n+Math.random())/count)+'%';
+      p.style.animationDelay = -random(0,19)+'s';
+      extra.append(p);
+    }
+    stage.append(extra);
+    active.push(extra.animate([{opacity:0},{opacity:1,offset:.32},{opacity:1,offset:.64},{opacity:0}],{duration,easing:'ease-in-out'}));
+    for(const p of [...petals,...extra.children]) {
+      const dx = distance*random(.64,1.1);
+      const delay = random(0, duration*.08);
+      const shift = (x,y) => (-dx*x)+'px '+(-dx*lift*y)+'px';
+      active.push(p.animate([
+        {translate:'0px 0px',easing:'ease-in-out'},
+        {translate:shift(1,1),offset:.48,easing:'ease-in-out'},
+        {translate:'0px 0px'}
+      ],{duration:duration-delay,delay}));
+    }
+    timer = setTimeout(()=>{clear();schedule(false)},duration);
+  }
+  function restart(){clear();schedule(firstVisit)}
+  reduced.addEventListener('change',restart);
+  document.addEventListener('visibilitychange',restart);
+  schedule(true);
+})();
+</script></body></html>
