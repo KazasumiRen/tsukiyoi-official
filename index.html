@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'; script-src 'sha256-C4w5PBaTnKU9F543ATO9cuWaHFsWSxO5ti6rjM0UlG0=' 'sha256-HLn0UITsuS+ovtOp+igAnFg8+t0Zj/NymaS1InuD2N0=' 'sha256-BB03c+GLf4HeE7SmtxYM8roYpPqShY7svaMo1sH47hg=' 'sha256-Y98++Tbgal32rrmQUOlB7QyOuF3S/CgtGL+S9aN5raM=' 'sha256-oP7auLVV0Mg3xmm+/xhMQJsD1MSsQYD8JYGFFLvElfk=' 'sha256-77N22LfW0EQyYBQuGfJ1Tl50ELlL4YuQwxMZp0wR9Cs='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; manifest-src 'self'; font-src 'self'; connect-src 'none'">
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'; script-src 'sha256-wt7xNI45fHkg8rAbLjd89Ps5BlbZzRomsEPyTNhdEtE=' 'sha256-HLn0UITsuS+ovtOp+igAnFg8+t0Zj/NymaS1InuD2N0=' 'sha256-BB03c+GLf4HeE7SmtxYM8roYpPqShY7svaMo1sH47hg=' 'sha256-Y98++Tbgal32rrmQUOlB7QyOuF3S/CgtGL+S9aN5raM=' 'sha256-oP7auLVV0Mg3xmm+/xhMQJsD1MSsQYD8JYGFFLvElfk=' 'sha256-77N22LfW0EQyYBQuGfJ1Tl50ELlL4YuQwxMZp0wR9Cs='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; manifest-src 'self'; font-src 'self'; connect-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>月宵界物語｜公式サイト</title>
 <meta name="description" content="月明かりの向こうに広がる、静かで優しい世界。天霧紫野と黒猫の宵が紡ぐ、癒しの現代ファンタジー小説『月宵界物語』の公式サイト。小説、映像小説、月宵画廊、宵のいる部屋などをお楽しみいただけます。">
 <link rel="manifest" href="./manifest.json">
@@ -262,8 +262,8 @@ open.onclick=()=>{
  snow.className='snow';
  snow.setAttribute('aria-hidden','true');
  const range=(a,b)=>a+Math.random()*(b-a);
- const flakes=Array.from({length:38},(_,i)=>{
-  const near=i>=30, el=document.createElement('i');
+ const flakes=Array.from({length:150},(_,i)=>{
+  const near=i>=120, el=document.createElement('i');
   if(near)el.className='near';
   el.style.left=(i*61.8034+range(0,2))%100+'%';
   el.style.opacity=near?range(.15,.4):range(.25,.55);
